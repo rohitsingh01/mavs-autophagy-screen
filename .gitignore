@@ -216,3 +216,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Data files - kept on Zenodo, not in repo
+*.xlsx
+*.csv
+data/
+
+# Output figures
+*.png
+*.pdf
+
+# Mac stuff
+.DS_Store
